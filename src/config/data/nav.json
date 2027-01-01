@@ -41,6 +41,22 @@
     ]
   },
   {
+    "title": "🚆 铁路工具",
+    "desc": "买票请到12306！，",
+    "items": [
+      {
+        "name": "客里表",
+        "link": "https://klb.cos.tg",
+        "desc": "国铁各线路营运里程 & 接算站查询工具"
+      },
+      {
+        "name": "普速新旧车次查询",
+        "link": "https://tc.cos.tg/",
+        "desc": "普速列车新旧车次查询对照工具"
+      }
+    ]
+  },
+  {
     "title": "🐋 NJU",
     "desc": "呢喃相关",
     "items": [
